@@ -32,7 +32,7 @@ classifiers = [
 ]
 dependencies = [
   "mcp>=2.3,<3",
-  "httpx>=0.28.1",
+  "httpx>=0.29.0",
   "pydantic>=2.14.4",
   "anyio>=4.16.0",
 ]
@@ -47,7 +47,7 @@ Documentation = "https://github.com/coopersimpson101-debug/aegis-mcp/tree/main/d
 [project.optional-dependencies]
 drone = ["pymavlink>=2.4.50", "pyserial>=3.5"]
 lab = ["paho-mqtt>=2.2.0"]
-anthropic = ["anthropic>=2.12.0"]
+anthropic = ["anthropic>=2.14.0"]
 all = ["aegis-mcp[drone,lab,anthropic]"]
 dev = ["aegis-mcp[all]", "pytest>=9.2.0", "pytest-asyncio>=1.5.0"]
 
